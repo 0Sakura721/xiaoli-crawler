@@ -1,0 +1,24 @@
+{
+  "name": "xiaoli-crawler",
+  "version": "1.0.0",
+  "description": "抓取「小力学伴」小程序的学习数据：考试记录、试卷题目、答题卡",
+  "main": "src/00-init.js",
+  "bin": {
+    "xiaoli-token": "src/get-token.js"
+  },
+  "scripts": {
+    "token": "node src/get-token.js",
+    "init": "node src/00-init.js",
+    "discover": "node src/01-discover-exams.js",
+    "crawl": "node src/02-crawl-exams.js",
+    "organize": "node src/03-organize.js",
+    "check": "node src/04-selfcheck.js",
+    "all": "node src/00-init.js && node src/01-discover-exams.js && node src/02-crawl-exams.js && node src/03-organize.js && node src/04-selfcheck.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["crawler", "education", "wechat", "miniprogram"],
+  "license": "MIT",
+  "private": true
+}
