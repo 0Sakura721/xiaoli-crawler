@@ -19,6 +19,6 @@
     "node": ">=18"
   },
   "keywords": ["crawler", "education", "wechat", "miniprogram"],
-  "license": "MIT",
+  "license": "UNLICENSED",
   "private": true
 }
